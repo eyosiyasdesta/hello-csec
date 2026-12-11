@@ -44,6 +44,7 @@
           <dd>3</dd>
         </dl>
       </section>
+      <!-- task creation form with fieldsets and labeled inputs -->
       <section id="new-task">
         <h2>Create a New Task</h2>
 
@@ -137,6 +138,225 @@
             <button type="submit">Submit Task</button>
           </p>
         </form>
+      </section>
+      <section id="new-task">
+        <h2>Create a New Task</h2>
+
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Task Details</legend>
+
+            <p>
+              <label for="task-title">Task Title</label><br />
+              <input
+                type="text"
+                id="task-title"
+                name="task_title"
+                placeholder="e.g., Finish database assignment"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="task-description">Description</label><br />
+              <textarea
+                id="task-description"
+                name="task_description"
+                rows="4"
+                cols="40"
+                placeholder="Briefly describe the task"
+              ></textarea>
+            </p>
+
+            <p>
+              <label for="task-due-date">Due Date</label><br />
+              <input
+                type="date"
+                id="task-due-date"
+                name="task_due_date"
+                required
+              />
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Classification</legend>
+
+            <p>
+              <label for="task-priority">Priority</label><br />
+              <select id="task-priority" name="task_priority" required>
+                <option value="">-- Select priority --</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="task-category">Category</label><br />
+              <select id="task-category" name="task_category" required>
+                <option value="">-- Select category --</option>
+                <option value="personal">Personal</option>
+                <option value="education">Education</option>
+                <option value="work">Work</option>
+                <option value="health">Health</option>
+                <option value="other">Other</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="task-status">Status</label><br />
+              <select id="task-status" name="task_status" required>
+                <option value="pending">Pending</option>
+                <option value="in-progress">In Progress</option>
+                <option value="completed">Completed</option>
+              </select>
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Notifications</legend>
+
+            <p>
+              <input
+                type="checkbox"
+                id="task-reminder"
+                name="task_reminder"
+                value="yes"
+              />
+              <label for="task-reminder">Remind me about this task</label>
+            </p>
+          </fieldset>
+
+          <p>
+            <button type="submit">Submit Task</button>
+          </p>
+        </form>
+      </section>
+      <!-- task list table with five sample tasks -->
+      <section id="my-tasks">
+        <h2>My Tasks</h2>
+
+        <table border="1">
+          <caption>
+            Your current tasks
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Done</th>
+              <th scope="col">Title</th>
+              <th scope="col">Description</th>
+              <th scope="col">Due Date</th>
+              <th scope="col">Priority</th>
+              <th scope="col">Category</th>
+              <th scope="col">Status</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <input
+                  type="checkbox"
+                  id="done-1"
+                  name="done_1"
+                  aria-label="Mark Finish database assignment as completed"
+                />
+              </td>
+              <th scope="row">Finish database assignment</th>
+              <td>Complete the ER diagram and SQL queries.</td>
+              <td><time datetime="2026-12-14">Dec 14, 2026</time></td>
+              <td>High</td>
+              <td>Education</td>
+              <td>In Progress</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input
+                  type="checkbox"
+                  id="done-2"
+                  name="done_2"
+                  aria-label="Mark Morning workout as completed"
+                  checked
+                />
+              </td>
+              <th scope="row">Morning workout</th>
+              <td>Gym session focusing on upper body.</td>
+              <td><time datetime="2026-12-10">Dec 10, 2026</time></td>
+              <td>Medium</td>
+              <td>Health</td>
+              <td>Completed</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input
+                  type="checkbox"
+                  id="done-3"
+                  name="done_3"
+                  aria-label="Mark Push project to GitHub as completed"
+                />
+              </td>
+              <th scope="row">Push project to GitHub</th>
+              <td>Commit latest changes to the public repo.</td>
+              <td><time datetime="2026-12-11">Dec 11, 2026</time></td>
+              <td>High</td>
+              <td>Work</td>
+              <td>Pending</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input
+                  type="checkbox"
+                  id="done-4"
+                  name="done_4"
+                  aria-label="Mark Buy groceries as completed"
+                />
+              </td>
+              <th scope="row">Buy groceries</th>
+              <td>Vegetables, bread, and eggs for the week.</td>
+              <td><time datetime="2026-12-12">Dec 12, 2026</time></td>
+              <td>Low</td>
+              <td>Personal</td>
+              <td>Pending</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input
+                  type="checkbox"
+                  id="done-5"
+                  name="done_5"
+                  aria-label="Mark Renew library card as completed"
+                />
+              </td>
+              <th scope="row">Renew library card</th>
+              <td>Renew the membership at the campus library.</td>
+              <td><time datetime="2026-12-08">Dec 8, 2026</time></td>
+              <td>Low</td>
+              <td>Other</td>
+              <td>Pending</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
       </section>
     </main>
   </body>
