@@ -1,4 +1,4 @@
-/* CSS RESET */
+/* CSS reset the browser's default styles */
 
 * {
   box-sizing: border-box;
@@ -6,4 +6,33 @@
 
 body {
   margin: 0;
+}
+/* CSS variables that we can use throughout the application */
+
+:root {
+  /* Colors */
+  --primary-color: #2563eb;
+  --secondary-color: #1e293b;
+  --background-color: #f8fafc;
+  --card-color: #ffffff;
+  --text-color: #334155;
+  --muted-color: #64748b;
+  --border-color: #e2e8f0;
+
+  /* Spacing between elements */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+
+  /* Border radius of elements */
+  --border-radius: 10px;
+}
+/* Global styles for the application(task manager) */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
 }
