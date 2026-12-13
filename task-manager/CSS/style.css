@@ -36,3 +36,67 @@ body {
   color: var(--text-color);
   line-height: 1.6;
 }
+/* header and Navigation */
+
+.site-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  background-color: var(--card-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.logo {
+  margin: 0;
+  color: var(--primary-color);
+  font-size: 24px;
+}
+
+.main-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spacing-md);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav a {
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.main-nav a:hover {
+  color: var(--primary-color);
+}
+
+.user-profile {
+  text-align: center;
+}
+
+.user-profile p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.user-profile a {
+  color: var(--muted-color);
+  text-decoration: none;
+}
+
+/* TABLET AND DESKTOP */
+
+@media (min-width: 768px) {
+  .site-header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .user-profile {
+    text-align: right;
+  }
+}
