@@ -350,3 +350,57 @@ body {
     grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
+/* SEARCH AND FILTER */
+
+.search-section {
+  margin: var(--spacing-lg) 0;
+}
+
+.search-fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  background-color: var(--card-color);
+}
+
+.search-fields p {
+  margin: 0;
+}
+
+.search-fields label {
+  display: block;
+  margin-bottom: var(--spacing-sm);
+  font-weight: 600;
+}
+
+.search-fields input,
+.search-fields select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  font: inherit;
+}
+
+.search-btn {
+  padding: 10px 20px;
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background-color: #46544d;
+}
+
+@media (min-width: 768px) {
+  .search-fields {
+    grid-template-columns: 2fr 1fr 1fr auto;
+    align-items: end;
+  }
+}

@@ -331,15 +331,15 @@
         </div>
       </section>
       <!-- search and filter controls -->
-      <section id="search-filter">
+      <section id="search-filter" class="search-section">
         <h2>Search and Filter Tasks</h2>
 
-        <form action="#" method="get">
-          <fieldset>
+        <form action="#" method="get" class="search-form">
+          <fieldset class="search-fields">
             <legend>Find your tasks</legend>
 
             <p>
-              <label for="search-query">Search by task name</label><br />
+              <label for="search-query">Search by task name</label>
               <input
                 type="search"
                 id="search-query"
@@ -349,7 +349,7 @@
             </p>
 
             <p>
-              <label for="filter-category">Category</label><br />
+              <label for="filter-category">Category</label>
               <select id="filter-category" name="filter_category">
                 <option value="all">All categories</option>
                 <option value="personal">Personal</option>
@@ -361,7 +361,7 @@
             </p>
 
             <p>
-              <label for="filter-status">Status</label><br />
+              <label for="filter-status">Status</label>
               <select id="filter-status" name="filter_status">
                 <option value="all">All statuses</option>
                 <option value="pending">Pending</option>
@@ -371,7 +371,7 @@
             </p>
 
             <p>
-              <button type="submit">Search</button>
+              <button type="submit" class="search-btn">Search</button>
             </p>
           </fieldset>
         </form>
