@@ -186,3 +186,116 @@ body {
 .submit-btn:hover {
   background-color: #1d4ed8;
 }
+/* Task List Table */
+
+.tasks-section {
+  margin: var(--spacing-lg) 0;
+}
+
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--card-color);
+}
+
+.tasks-table th,
+.tasks-table td {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--border-color);
+  text-align: left;
+}
+
+/* Only style column headings */
+.tasks-table thead th {
+  background-color: #303a36;
+  color: #ffffff;
+}
+
+.tasks-table tbody th {
+  background-color: transparent;
+  color: var(--text-color);
+}
+
+.tasks-table tbody tr:hover {
+  background-color: #f1f3ef;
+}
+
+.completed-task {
+  background-color: #f0f4ef;
+}
+
+/* PRIORITY BADGES */
+
+.priority-high,
+.priority-medium,
+.priority-low,
+.status-pending,
+.status-progress,
+.status-completed {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.priority-high {
+  background: #f5e8e2;
+  color: #955b43;
+}
+
+.priority-medium {
+  background: #f3efdf;
+  color: #88733e;
+}
+
+.priority-low {
+  background: #e7eee6;
+  color: #58745b;
+}
+
+/* STATUS */
+
+.status-pending {
+  background: #eeeeeb;
+  color: #666b64;
+}
+
+.status-progress {
+  background: #f3efdf;
+  color: #88733e;
+}
+
+.status-completed {
+  background: #e7eee6;
+  color: #58745b;
+}
+
+/* ACTION BUTTONS */
+
+.edit-btn,
+.delete-btn {
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #303a36;
+  color: white;
+  border: 1px solid #303a36;
+}
+
+.delete-btn {
+  background: transparent;
+  color: #955b43;
+  border: 1px solid #c9a99a;
+}
+
+.edit-btn:hover {
+  background: #46544d;
+}
+
+.delete-btn:hover {
+  background: #f5e8e2;
+}

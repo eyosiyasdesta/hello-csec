@@ -150,13 +150,15 @@
         </form>
       </section>
       <!-- task list table with five sample tasks -->
-      <section id="my-tasks">
+
+      <section id="my-tasks" class="tasks-section">
         <h2>My Tasks</h2>
 
-        <table border="1">
+        <table class="tasks-table">
           <caption>
             Your current tasks
           </caption>
+
           <thead>
             <tr>
               <th scope="col">Done</th>
@@ -169,6 +171,7 @@
               <th scope="col">Actions</th>
             </tr>
           </thead>
+
           <tbody>
             <tr>
               <td>
@@ -182,15 +185,16 @@
               <th scope="row">Finish CSEC's HTML project</th>
               <td>Complete the ER diagram and SQL queries.</td>
               <td><time datetime="2026-12-14">Dec 14, 2026</time></td>
-              <td>High</td>
+              <td><span class="priority-high">High</span></td>
               <td>Education</td>
-              <td>In Progress</td>
+              <td><span class="status-progress">In Progress</span></td>
               <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
+                <button type="button" class="edit-btn">Edit</button>
+                <button type="button" class="delete-btn">Delete</button>
               </td>
             </tr>
-            <tr>
+
+            <tr class="completed-task">
               <td>
                 <input
                   type="checkbox"
@@ -203,14 +207,15 @@
               <th scope="row">Morning workout</th>
               <td>Gym session focusing on upper body.</td>
               <td><time datetime="2026-12-10">Dec 10, 2026</time></td>
-              <td>Medium</td>
+              <td><span class="priority-medium">Medium</span></td>
               <td>Health</td>
-              <td>Completed</td>
+              <td><span class="status-completed">Completed</span></td>
               <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
+                <button type="button" class="edit-btn">Edit</button>
+                <button type="button" class="delete-btn">Delete</button>
               </td>
             </tr>
+
             <tr>
               <td>
                 <input
@@ -223,14 +228,15 @@
               <th scope="row">Push project to GitHub</th>
               <td>Commit latest changes to the public repo.</td>
               <td><time datetime="2026-12-11">Dec 11, 2026</time></td>
-              <td>High</td>
+              <td><span class="priority-high">High</span></td>
               <td>Work</td>
-              <td>Pending</td>
+              <td><span class="status-pending">Pending</span></td>
               <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
+                <button type="button" class="edit-btn">Edit</button>
+                <button type="button" class="delete-btn">Delete</button>
               </td>
             </tr>
+
             <tr>
               <td>
                 <input
@@ -243,14 +249,15 @@
               <th scope="row">Buy groceries</th>
               <td>Vegetables, bread, and eggs for the week.</td>
               <td><time datetime="2026-12-12">Dec 12, 2026</time></td>
-              <td>Low</td>
+              <td><span class="priority-low">Low</span></td>
               <td>Personal</td>
-              <td>Pending</td>
+              <td><span class="status-pending">Pending</span></td>
               <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
+                <button type="button" class="edit-btn">Edit</button>
+                <button type="button" class="delete-btn">Delete</button>
               </td>
             </tr>
+
             <tr>
               <td>
                 <input
@@ -263,12 +270,12 @@
               <th scope="row">Renew library card</th>
               <td>Renew the membership at the campus library.</td>
               <td><time datetime="2026-12-08">Dec 8, 2026</time></td>
-              <td>Low</td>
+              <td><span class="priority-low">Low</span></td>
               <td>Other</td>
-              <td>Pending</td>
+              <td><span class="status-pending">Pending</span></td>
               <td>
-                <button type="button">Edit</button>
-                <button type="button">Delete</button>
+                <button type="button" class="edit-btn">Edit</button>
+                <button type="button" class="delete-btn">Delete</button>
               </td>
             </tr>
           </tbody>
