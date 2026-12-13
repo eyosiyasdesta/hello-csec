@@ -338,6 +338,16 @@ body {
 .category-card h3 {
   margin-top: 0;
 }
+.category-card {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
 
 @media (min-width: 768px) {
   .categories-grid {
@@ -418,6 +428,7 @@ body {
   color: var(--muted-color);
   max-width: 700px;
 }
+/* Footer section */
 .site-footer {
   display: flex;
   flex-direction: column;
@@ -472,4 +483,88 @@ body {
 .social-links a:hover {
   color: white;
   transform: translateY(-3px);
+}
+/* Mobile task table */
+@media (max-width: 600px) {
+  .tasks-table,
+  .tasks-table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .tasks-table thead {
+    display: none;
+  }
+
+  .tasks-table tr {
+    display: block;
+    width: 100%;
+    margin-bottom: var(--spacing-md);
+    padding: var(--spacing-md);
+    background: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+  }
+
+  .tasks-table td,
+  .tasks-table tbody th[scope="row"] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border-color);
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  .tasks-table tbody th[scope="row"]::before {
+    content: "Task";
+    font-weight: 600;
+    color: var(--muted-color);
+  }
+
+  .tasks-table td:nth-child(1)::before {
+    content: "Done";
+  }
+  .tasks-table td:nth-child(2)::before {
+    content: "Description";
+  }
+  .tasks-table td:nth-child(3)::before {
+    content: "Due Date";
+  }
+  .tasks-table td:nth-child(4)::before {
+    content: "Priority";
+  }
+  .tasks-table td:nth-child(5)::before {
+    content: "Category";
+  }
+  .tasks-table td:nth-child(6)::before {
+    content: "Status";
+  }
+  .tasks-table td:nth-child(7)::before {
+    content: "Actions";
+  }
+
+  .tasks-table td::before {
+    flex-shrink: 0;
+    font-weight: 600;
+    color: var(--muted-color);
+    text-align: left;
+  }
+
+  .tasks-table td:last-child {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    border-bottom: none;
+  }
+
+  .tasks-table td:last-child::before {
+    margin-right: auto;
+  }
+
+  .tasks-table caption {
+    margin-bottom: var(--spacing-md);
+  }
 }
