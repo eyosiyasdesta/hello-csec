@@ -299,3 +299,54 @@ body {
 .delete-btn:hover {
   background: #f5e8e2;
 }
+/* CATEGORIES */
+
+.categories-section {
+  margin: var(--spacing-lg) 0;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+}
+
+.category-card {
+  padding: var(--spacing-lg);
+  background-color: var(--card-color);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid #8b948b;
+  border-radius: var(--border-radius);
+}
+
+.category-card.personal {
+  border-top-color: #9b8b78;
+}
+.category-card.education {
+  border-top-color: #788b9b;
+}
+.category-card.work {
+  border-top-color: #8b948b;
+}
+.category-card.health {
+  border-top-color: #82977e;
+}
+.category-card.other {
+  border-top-color: #a18b9b;
+}
+
+.category-card h3 {
+  margin-top: 0;
+}
+
+@media (min-width: 768px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .categories-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
