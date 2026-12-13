@@ -404,3 +404,17 @@ body {
     align-items: end;
   }
 }
+/* ABOUT SECTION */
+
+.about-section {
+  margin: var(--spacing-lg) 0;
+  padding: var(--spacing-lg);
+  background-color: var(--card-color);
+  border-left: 4px solid #82977e;
+  border-radius: var(--border-radius);
+}
+
+.about-section p {
+  color: var(--muted-color);
+  max-width: 700px;
+}
