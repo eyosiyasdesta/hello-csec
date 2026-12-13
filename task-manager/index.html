@@ -55,11 +55,11 @@
         </dl>
       </section>
       <!-- task creation form with fieldsets and labeled inputs -->
-      <section id="new-task">
+      <section id="new-task" class="task-form-section">
         <h2>Create a New Task</h2>
 
-        <form action="#" method="post">
-          <fieldset>
+        <form action="#" method="post" class="task-form">
+          <fieldset class="form-group">
             <legend>Task Details</legend>
 
             <p>
@@ -95,13 +95,13 @@
             </p>
           </fieldset>
 
-          <fieldset>
+          <fieldset class="form-group">
             <legend>Classification</legend>
 
             <p>
               <label for="task-priority">Priority</label><br />
               <select id="task-priority" name="task_priority" required>
-                <option value="">-- Select priority --</option>
+                <option value="">Select priority</option>
                 <option value="low">Low</option>
                 <option value="medium">Medium</option>
                 <option value="high">High</option>
@@ -111,7 +111,7 @@
             <p>
               <label for="task-category">Category</label><br />
               <select id="task-category" name="task_category" required>
-                <option value="">-- Select category --</option>
+                <option value="">Select category</option>
                 <option value="personal">Personal</option>
                 <option value="education">Education</option>
                 <option value="work">Work</option>
@@ -130,7 +130,7 @@
             </p>
           </fieldset>
 
-          <fieldset>
+          <fieldset class="form-group">
             <legend>Notifications</legend>
 
             <p>
@@ -145,7 +145,7 @@
           </fieldset>
 
           <p>
-            <button type="submit">Submit Task</button>
+            <button type="submit" class="submit-btn">Submit Task</button>
           </p>
         </form>
       </section>

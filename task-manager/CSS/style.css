@@ -131,3 +131,58 @@ body {
   font-size: 28px;
   font-weight: bold;
 }
+/* For the Task Form */
+/* TASK FORM STYLING */
+
+.task-form-section {
+  background-color: var(--card-color);
+  padding: var(--spacing-lg);
+  margin: var(--spacing-lg) 0;
+  border-radius: var(--border-radius);
+}
+
+.task-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+}
+
+.task-form p {
+  margin-bottom: var(--spacing-md);
+}
+
+.task-form input:not([type="checkbox"]),
+.task-form textarea,
+.task-form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  font: inherit;
+}
+
+.task-form input:focus,
+.task-form textarea:focus,
+.task-form select:focus {
+  outline: 2px solid var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.task-form > .form-group:last-of-type,
+.task-form > p {
+  grid-column: 1 / -1;
+}
+
+.submit-btn {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #1d4ed8;
+}
